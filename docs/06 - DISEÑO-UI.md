@@ -21,7 +21,7 @@ El diseño sigue el mockup de la página de inicio: encabezado blanco con el log
 - **Encabezado:** fondo blanco. A la izquierda va el logo: versión horizontal en computadora y monograma SD en celular. En el centro y a la derecha, el menú: INICIO, SERVICIOS, TRABAJOS, NOSOTROS y el botón CONTACTO. Con la sesión de Sergio iniciada, aparece también el enlace PANEL ADMIN junto a CONTACTO; al salir, deja de aparecer.
 - **Selector de tema:** botón en el encabezado para cambiar entre modo claro y oscuro. En celular se ve en la barra superior (junto al botón de menú), sin necesidad de abrir el menú. En escritorio se ve en el encabezado junto a la navegación. Tiene nombre accesible y estado (`aria-pressed`).
 - **Menú:** letras mayúsculas con espacio entre letras, en Negro Carbón. La página activa va en Ocre Profundo con un subrayado del mismo color. En celular se convierte en menú de tres rayas.
-- **Pie de página:** en modo claro, fondo plano Negro Carbón con logo horizontal blanco; en modo oscuro, fondo en degradado de Negro Carbón a Ocre Profundo con monograma dorado principal transparente. Ambos logos tienen el mismo ancho. En computadora, el logo y los datos quedan en la fila superior, y la línea de derechos de autor: «© 2026 - Yapura Gaston - Tec. Sup en Desarrollo de Software - 3er Año» queda centrada debajo. En celular, todo se apila. El degradado oscuro se arma con `linear-gradient` usando `var(--color-fondo)` y `var(--color-acento)`, sin colores nuevos.
+- **Pie de página:** en modo claro, fondo plano Negro Carbón con logo horizontal blanco; en modo oscuro, fondo en degradado de Negro Carbón a Ocre Profundo con el mismo logo horizontal blanco y el fondo negro transparentado visualmente. El logo tiene el mismo ancho y ubicación en ambos temas. En computadora, el logo y los datos quedan en la fila superior, y la línea de derechos de autor: «© 2026 - Yapura Gaston - Tec. Sup en Desarrollo de Software - 3er Año» queda centrada debajo. En celular, todo se apila. El degradado oscuro se arma con `linear-gradient` usando `var(--color-fondo)` y `var(--color-acento)`, sin colores nuevos.
 - **Botón flotante de WhatsApp:** circular, abajo a la derecha, fijo mientras se navega. Fondo Ocre Profundo e ícono blanco.
 
 ## Portada de inicio
@@ -56,7 +56,7 @@ El diseño sigue el mockup de la página de inicio: encabezado blanco con el log
 - El modo oscuro usa las mismas variables de marca, con el mapeo definido en `docs/00 - IDENTIDAD-MARCA.md` (fondo carbón, texto blanco, acento ocre igual).
 - Las secciones oscuras del sitio (como la llamada a contacto) y los modales respetan el tema elegido y no cambian de color de golpe al alternar.
 - En modo oscuro, el encabezado usa fondo carbón y textos claros; el logo cambia a la versión blanca.
-- En modo claro, el pie mantiene el fondo plano Negro Carbón (`--color-principal`) y el logo blanco. En modo oscuro, mantiene el degradado de Negro Carbón a Ocre Profundo (arranca en `--color-fondo`) con el monograma dorado principal; el texto blanco sigue siendo legible sobre ambos extremos.
+- En modo claro, el pie mantiene el fondo plano Negro Carbón (`--color-principal`) y el logo blanco. En modo oscuro, mantiene el degradado de Negro Carbón a Ocre Profundo (arranca en `--color-fondo`) con el mismo logo blanco; el fondo negro del archivo se transparenta visualmente y el texto blanco sigue siendo legible sobre ambos extremos.
 - Tarjetas, formularios, tabla y modales adaptan fondo, texto y bordes mediante variables (sin colores nuevos).
 
 ## Panel privado de Sergio
