@@ -12,6 +12,10 @@ export function normalizarOrigen(valor) {
 }
 
 const configuracionNext = {
+  // Actualizacion de seguridad de Next.js.
+  experimental: {
+    agentUpgrade: "security",
+  },
   // Las fotos de los trabajos se piden a /api/trabajos/<id>/foto?foto=<id>.
   // Los logos salen de public/img/marca/.
   images: {
