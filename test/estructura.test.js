@@ -76,6 +76,16 @@ test("el pie muestra el credito de autor y el degradado de la marca", () => {
   assert.match(css, /:root\[data-tema="oscuro"\] \.pie-derechos\s*\{[^}]*color: var\(--color-principal\)/);
 });
 
+test("el sitio incluye animaciones suaves y respeta menos movimiento", () => {
+  const css = leerArchivo("app/globals.css");
+
+  assert.match(css, /main > \*\s*\{[^}]*animation: aparecer-contenido/);
+  assert.match(css, /@keyframes aparecer-contenido/);
+  assert.match(css, /@keyframes aparecer-menu/);
+  assert.match(css, /\.tarjeta-trabajo:hover\s*\{[^}]*transform: translateY\(-4px\)/);
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]*animation-duration: 0\.01ms !important/);
+});
+
 test("la portada usa el titulo de la marca", () => {
   const inicio = leerArchivo("app/page.js");
   assert.match(inicio, /Decoraciones que transforman tus espacios/);

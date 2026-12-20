@@ -41,11 +41,40 @@ body {
   line-height: 1.6;
   min-height: 100vh;
   min-height: 100dvh;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 /* El contenido empuja el pie hasta el fondo, tambien en paginas cortas. */
 main {
   flex: 1 0 auto;
+}
+
+main > * {
+  animation: aparecer-contenido 0.45s ease-out both;
+}
+
+@keyframes aparecer-contenido {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes aparecer-menu {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* Evita que la pagina de fondo se desplace con el menu del celular abierto. */
@@ -124,6 +153,7 @@ img {
   flex-shrink: 0;
   position: sticky;
   top: 0;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
   z-index: 50;
 }
 
@@ -178,12 +208,14 @@ img {
   height: 44px;
   justify-content: center;
   padding: 0;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
   width: 44px;
 }
 
 .selector-tema:hover {
   border-color: var(--color-acento);
   color: var(--color-acento);
+  transform: rotate(8deg);
 }
 
 .selector-tema:focus-visible {
@@ -208,7 +240,13 @@ img {
   height: 44px;
   justify-content: center;
   padding: 0;
+  transition: border-color 0.2s ease, transform 0.2s ease;
   width: 44px;
+}
+
+.menu-boton:hover {
+  border-color: var(--color-acento);
+  transform: scale(1.04);
 }
 
 .menu-icono {
@@ -263,6 +301,7 @@ img {
   padding: 0.9rem 0;
   text-decoration: none;
   text-transform: uppercase;
+  transition: border-color 0.2s ease, color 0.2s ease;
 }
 
 .menu-enlace-activo {
@@ -288,6 +327,7 @@ img {
   padding: 0.8rem 1.4rem;
   text-decoration: none;
   text-transform: uppercase;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 .boton-principal {
@@ -300,6 +340,7 @@ img {
   background: var(--color-principal);
   border-color: var(--color-principal);
   color: var(--color-fondo);
+  transform: translateY(-2px);
 }
 
 .boton-secundario {
@@ -311,6 +352,7 @@ img {
 .boton-secundario:hover {
   background: var(--color-acento);
   color: var(--color-fondo);
+  transform: translateY(-2px);
 }
 
 .boton-peligro {
@@ -323,6 +365,7 @@ img {
   background: var(--color-principal);
   border-color: var(--color-principal);
   color: var(--color-fondo);
+  transform: translateY(-2px);
 }
 
 .boton-peligro:disabled {
@@ -348,6 +391,7 @@ img {
   flex-shrink: 0;
   margin-top: 4rem;
   padding: 2.5rem 0;
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
 }
 
 :root[data-tema="oscuro"] .pie {
@@ -387,6 +431,7 @@ img {
 .enlace-pie {
   color: var(--color-fondo);
   text-decoration: none;
+  transition: color 0.2s ease, opacity 0.2s ease;
 }
 
 :root[data-tema="oscuro"] .pie-contacto p,
@@ -425,6 +470,7 @@ img {
 }
 
 .enlace-pie:hover {
+  opacity: 0.82;
   text-decoration: underline;
 }
 
@@ -450,6 +496,7 @@ img {
 
 @media (max-width: 899px) {
   .menu-navegacion.menu-abierto {
+    animation: aparecer-menu 0.25s ease-out both;
     background: var(--color-fondo);
     border-top: 1px solid var(--color-acento-suave);
     box-shadow: 0 12px 24px var(--color-acento-suave);
@@ -530,8 +577,13 @@ img {
 
 /* Respeta a quien prefiere ver menos movimiento. */
 @media (prefers-reduced-motion: reduce) {
-  .menu-linea {
-    transition: none;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
 
@@ -617,11 +669,18 @@ img {
   border-radius: var(--radio-borde);
   height: 100%;
   overflow: hidden;
+  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.tarjeta-trabajo:hover {
+  box-shadow: 0 10px 24px var(--color-acento-suave);
+  transform: translateY(-4px);
 }
 
 .tarjeta-foto img {
   aspect-ratio: 3 / 2;
   object-fit: cover;
+  transition: opacity 0.2s ease, transform 0.25s ease;
   width: 100%;
 }
 
@@ -846,6 +905,7 @@ button.tarjeta-foto {
 
 button.tarjeta-foto:hover img {
   opacity: 0.92;
+  transform: scale(1.03);
 }
 
 .filtro-servicios {
