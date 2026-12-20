@@ -12,8 +12,8 @@ test("el numero de WhatsApp solo tiene digitos", () => {
   assert.match(NUMERO_WHATSAPP, /^\d+$/);
 });
 
-test("el telefono visible usa el marcador", () => {
-  assert.equal(NUMERO_TELEFONO, "+54 9 3837 000000");
+test("el telefono visible usa el numero de Sergio", () => {
+  assert.equal(NUMERO_TELEFONO, "+54 9 3837 436660");
 });
 
 test("el enlace de WhatsApp incluye el mensaje codificado", () => {

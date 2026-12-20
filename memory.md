@@ -43,7 +43,7 @@ Stack: Next.js (React) + PostgreSQL (Neon) + GitHub + Vercel.
 | Estilos | CSS con variables, sin Tailwind ni Bootstrap | Colores y tipografías se escriben una sola vez en `globals.css` |
 | Contacto | WhatsApp con mensaje prellenado, botón de llamada y formulario | Es como los clientes llegan hoy a Sergio |
 | Precios | No se publican; marcador `$ 0` | Se consultan por WhatsApp o llamada |
-| Número de WhatsApp y teléfono | Marcador `+54 9 3837 000000` en `lib/contacto.js` | Lo cambia Sergio si hace falta |
+| Número de WhatsApp y teléfono | Número real `+54 9 3837 436660` en `lib/contacto.js` | Centralizado para WhatsApp y llamadas |
 | Panel privado | Entrada por `/admin`, noindex en buscadores y enlace visible en el menú solo con sesión activa | Sergio ve las consultas sin tocar la base de datos y puede regresar desde la página pública |
 | Acceso al panel | Un solo usuario; contraseña como hash bcrypt en variables de entorno; sesión de 8 horas; 5 intentos fallidos cada 15 minutos | No hace falta una tabla de usuarios |
 | Acceso a la base | `@neondatabase/serverless` | Driver oficial de Neon, compatible con Vercel y con consultas parametrizadas |

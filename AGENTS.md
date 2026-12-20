@@ -51,7 +51,7 @@ Stack: Next.js (React) + PostgreSQL (Neon) + GitHub + Vercel.
 - No mostrar, subir a GitHub ni exponer en el navegador `DATABASE_URL`, `ADMIN_CLAVE_HASH` ni `SESION_SECRETA`, y no ponerles el prefijo `NEXT_PUBLIC_`.
 - No usar `dangerouslySetInnerHTML`.
 - No mostrar las consultas guardadas fuera del panel privado.
-- No inventar datos: los precios quedan en `$ 0` y el teléfono como marcador `+54 9 3837 000000`.
+- No inventar datos: los precios quedan en `$ 0`; el teléfono real se lee de `lib/contacto.js`.
 - No cambiar el stack sin editar antes `docs/03-TECNOLOGIAS.md`.
 
 ## Si algo no está claro

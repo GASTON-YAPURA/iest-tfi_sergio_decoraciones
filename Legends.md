@@ -31,7 +31,7 @@ Este archivo explica los códigos, símbolos y términos que se usan en el resto
 | `RF01` a `RF11` | Requerimiento funcional: algo que el sitio hace | `02-REQUERIMIENTOS.md` |
 | `RNF01` a `RNF07` | Requerimiento no funcional: una cualidad del sitio (velocidad, seguridad, etc.) | `02-REQUERIMIENTOS.md` |
 | Alta / Media / Baja | Prioridad de un requerimiento | `02-REQUERIMIENTOS.md` |
-| `+54 9 3837 000000` | Marcador del número de WhatsApp y teléfono; Sergio lo cambia por el real | `lib/contacto.js` |
+| `+54 9 3837 436660` | Número real de WhatsApp y teléfono | `lib/contacto.js` |
 | `$ 0` | Marcador de precio: los precios no se publican | `01-CONTEXTO.md`, `AGENTS.md` |
 | `←` | Comentario sobre la función de un archivo en el árbol de carpetas | `04-ARQUITECTURA.md` |
 | `` ` ` `` (comillas invertidas) | Nombre de archivo, carpeta, variable o código | Todos los archivos |

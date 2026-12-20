@@ -147,4 +147,4 @@ Ejemplo de una consulta (datos de muestra):
 
 | nombre | telefono | mensaje | atendida | archivada |
 |---|---|---|---|---|
-| María Pérez | +54 9 3837 000000 | Quiero consultar por pintura de un dormitorio | no | no |
+| María Pérez | +54 9 3837 436660 | Quiero consultar por pintura de un dormitorio | no | no |

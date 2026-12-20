@@ -15,7 +15,7 @@ La ficha detallada de cada pieza visual está en `multimedia/FICHAS-IA.md`.
 | Código del sitio (`app/`, `components/`, `lib/`, `db/`, `test/`) | **Sí, con revisión** | Se escribió con el agente **OpenCode** a partir de las especificaciones de `docs/`. Cada archivo se leyó, se probó y se corrigió antes de darlo por terminado. |
 | Documentación (`docs/`, `memory.md`, `Commits.md`, `Legends.md`) | **Sí, con revisión** | Se redactó con el mismo agente a partir de las decisiones del autor. El autor revisó y aprobó el contenido. |
 | Datos de la base (títulos, descripciones, textos alternativos) | **Sí, con revisión** | Son datos de muestra inventados para el prototipo; se reemplazan por los reales de Sergio. |
-| Número de teléfono y precios | **No** | Son marcadores (`+54 9 3837 000000` y `$ 0`). No se inventaron datos reales. |
+| Número de teléfono y precios | **No** | El número real es `+54 9 3837 436660`; los precios siguen como marcador `$ 0`. |
 
 ## 2. Herramientas usadas
 

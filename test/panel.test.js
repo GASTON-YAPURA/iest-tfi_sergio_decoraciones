@@ -333,7 +333,7 @@ test("el pdf arma las cinco columnas y el estado de cada consulta", async () => 
     {
       creada_en: "2026-10-28T15:30:00Z",
       nombre: "María",
-      telefono: "+54 9 3837 000000",
+      telefono: "+54 9 3837 436660",
       mensaje: "Quiero pintar",
       atendida: false,
       archivada: false,

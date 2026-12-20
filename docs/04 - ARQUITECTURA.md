@@ -125,7 +125,7 @@ sergio-decoraciones/
 | `lib/validacion.js` | Valida nombre, teléfono y mensaje antes de guardar |
 | `lib/limite.js` | Limita las consultas por minuto y los intentos fallidos de ingreso |
 | `lib/fechas.js` | Formatea las fechas de las consultas en la hora de Tinogasta |
-| `lib/contacto.js` | Único lugar donde se escribe el número de contacto (marcador `+54 9 3837 000000`) |
+| `lib/contacto.js` | Único lugar donde se escribe el número de contacto (`+54 9 3837 436660`) |
 | `app/admin/` | Panel privado de Sergio: ingreso, consultas y trabajos |
 | `app/admin/layout.js` | Marca las páginas del panel como `noindex` y arma la navegación privada |
 | `app/api/trabajos/[id]/foto/route.js` | Entrega una foto guardada en la base, con caché |

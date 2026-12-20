@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { NUMERO_TELEFONO } from "../lib/contacto";
 import { LIMITES, validarConsulta } from "../lib/validacion";
 
 const VALORES_INICIALES = { nombre: "", telefono: "", mensaje: "" };
@@ -140,7 +141,7 @@ export default function FormularioConsulta() {
           onChange={manejarCambio}
           maxLength={LIMITES.telefono}
           autoComplete="tel"
-          placeholder="+54 9 3837 000000"
+          placeholder={NUMERO_TELEFONO}
           aria-invalid={errores.telefono ? "true" : undefined}
           aria-describedby={
             errores.telefono

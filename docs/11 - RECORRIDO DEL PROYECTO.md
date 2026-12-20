@@ -203,7 +203,7 @@ Las diez etapas están en `08 - TAREAS.md`. Cada una tiene sus tareas con casill
 
 ### Paso a paso
 
-1. **Se centralizaron los números** en `lib/contacto.js`. Hoy son marcadores (`+54 9 3837 000000`) porque el dato real no se inventa. Ese archivo arma:
+1. **Se centralizaron los números** en `lib/contacto.js`. El número de contacto es `+54 9 3837 436660`. Ese archivo arma:
    - el enlace de WhatsApp: `https://wa.me/<digitos>?text=<mensaje>` con el mensaje ya escrito y codificado con `encodeURIComponent`;
    - el enlace de llamada: `tel:+<numero>`.
 

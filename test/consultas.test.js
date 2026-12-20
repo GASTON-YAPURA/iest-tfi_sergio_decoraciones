@@ -19,7 +19,7 @@ function leerArchivo(ruta) {
 test("valida una consulta completa y quita los espacios sobrantes", () => {
   const resultado = validarConsulta({
     nombre: "  María Pérez  ",
-    telefono: "  +54 9 3837 000000  ",
+    telefono: "  +54 9 3837 436660  ",
     mensaje: "  Quiero pintar un dormitorio.  ",
   });
 
@@ -27,7 +27,7 @@ test("valida una consulta completa y quita los espacios sobrantes", () => {
   assert.deepEqual(resultado.errores, {});
   assert.deepEqual(resultado.datos, {
     nombre: "María Pérez",
-    telefono: "+54 9 3837 000000",
+    telefono: "+54 9 3837 436660",
     mensaje: "Quiero pintar un dormitorio.",
   });
 });
@@ -83,7 +83,7 @@ test("rechaza un telefono con letras o sin numeros", () => {
 test("acepta numeros, espacios y los signos del telefono", () => {
   const resultado = validarConsulta({
     nombre: "Sergio",
-    telefono: "+54 (9) 3837-000000",
+    telefono: "+54 (9) 3837-436660",
     mensaje: "Consulta por molduras",
   });
 
@@ -131,6 +131,8 @@ test("el formulario avisa para que se usan los datos y muestra los estados", () 
   assert.match(formulario, /name="nombre"/);
   assert.match(formulario, /name="telefono"/);
   assert.match(formulario, /name="mensaje"/);
+  assert.match(formulario, /NUMERO_TELEFONO/);
+  assert.match(formulario, /placeholder=\{NUMERO_TELEFONO\}/);
   assert.match(formulario, /\/api\/consultas/);
   assert.match(formulario, /solo para responder esta consulta/i);
   assert.match(formulario, /role="status"/);
