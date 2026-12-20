@@ -52,6 +52,16 @@ Este documento cuenta **cómo se construyó** el sitio de Sergio Decoraciones: q
 
 ---
 
+## 1-B. Modo claro/oscuro (Etapa 14)
+
+El sitio arranca siempre en **modo claro**. Desde el encabezado se puede cambiar a **modo oscuro** con un bot?n que est? visible tambi?n en el celular. La preferencia se guarda en `localStorage` y en una cookie para que la pr?xima visita arranque con el tema elegido.
+
+El cambio no agrega librer?as ni colores nuevos: invierte los valores de las variables de marca (fondo carb?n y textos blancos en oscuro) y usa las versiones blancas del logo sobre fondos oscuros. El servidor lee la cookie y aplica `data-tema` en `<html>` para evitar un destello inicial. Se ajustaron adem?s los fondos de modales y del visor de fotos para que el contraste se mantenga.
+
+Se comprob? con `npm test` (113 pruebas) y `npm run build`, ambos correctos.
+
+---
+
 ## 2. Cómo se trabajó (el método)
 
 El proyecto no se hizo "de una sola vez". Se siguió un ciclo de trabajo escrito en `AGENTS.md` y en `CONSTITUCIÓN.md`:

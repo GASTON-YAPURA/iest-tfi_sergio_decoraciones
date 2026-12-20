@@ -28,9 +28,31 @@ test("globals.css define las variables de la marca", () => {
   }
 });
 
-test("el layout declara el idioma español", () => {
+test("el layout declara el idioma español y el tema por defecto claro", () => {
   const layout = leerArchivo("app/layout.js");
-  assert.match(layout, /<html lang="es"/);
+  assert.match(layout, /<html lang="es" data-tema=\{tema\}/);
+  assert.match(layout, /=== "oscuro" \? "oscuro" : "claro"/);
+});
+
+test("el selector de tema es accesible y recuerda la preferencia", () => {
+  const selector = leerArchivo("components/SelectorTema.js");
+  const css = leerArchivo("app/globals.css");
+
+  assert.match(selector, /aria-pressed=\{esOscuro\}/);
+  assert.match(selector, /aria-label=\{esOscuro \? "Cambiar a modo claro" : "Cambiar a modo oscuro"\}/);
+  assert.match(selector, /localStorage\.setItem\("tema", nuevoTema\)/);
+  assert.match(selector, /document\.cookie = `tema=\$\{nuevoTema\}/);
+  assert.match(css, /:root\[data-tema="oscuro"\]/);
+  assert.match(css, /\.selector-tema:focus-visible/);
+});
+
+test("los logos del encabezado cambian segun el tema", () => {
+  const layout = leerArchivo("app/layout.js");
+  const css = leerArchivo("app/globals.css");
+
+  assert.match(layout, /logo-horizontal-blanco\.png/);
+  assert.match(layout, /logo-sd-blanco\.png/);
+  assert.match(css, /:root\[data-tema="oscuro"\] \.logo-tema-claro/);
 });
 
 test("la portada usa el titulo de la marca", () => {

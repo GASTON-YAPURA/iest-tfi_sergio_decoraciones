@@ -70,17 +70,29 @@ Cinzel es la tipografía del logo y se muestra en letras capitales, por eso se u
 | "Contanos qué ambiente querés renovar." | "Solicite su cotización mediante el formulario." |
 | "Trabajamos con prolijidad y cumplimos los plazos." | "¡Somos los mejores del mundo!" |
 
+## Temas (claro / oscuro)
+
+El sitio arranca siempre en **tema claro**. El usuario puede cambiar a **tema oscuro** desde el encabezado; la preferencia se recuerda. Ambos temas usan solo la paleta de marca.
+
+| Variable | Tema claro (default) | Tema oscuro |
+|---|---|---|
+| `--color-fondo` | `#FFFFFF` | `#1A1A1A` |
+| `--color-principal` | `#1A1A1A` | `#FFFFFF` |
+| `--color-acento` | `#815922` | `#815922` |
+| `--color-secundario` | `#6C6D6F` | `#6C6D6F` |
+| `--color-acento-suave` | `rgba(129, 89, 34, 0.10)` | `rgba(129, 89, 34, 0.20)` |
+| `--color-overlay` | `rgba(26, 26, 26, 0.88)` | `rgba(26, 26, 26, 0.94)` |
+| `--color-overlay-texto` | `#FFFFFF` | `#FFFFFF` |
+
+Notas:
+- El acento ocre se mantiene igual en ambos temas.
+- En modo oscuro, los textos y títulos pasan a blanco (`--color-principal`) y el fondo a Negro Carbón.
+- Los botones principales mantienen fondo ocre y texto blanco.
+- El logo del encabezado usa la versión blanca sobre fondos oscuros (ya definida en la tabla de logos).
+
 ## Variables para el código
 
 Copiar tal cual en `app/globals.css`. La IA usa SIEMPRE estas variables, nunca colores escritos a mano.
-
-| Variable | Valor |
-|---|---|
-| `--color-fondo` | `#FFFFFF` |
-| `--color-principal` | `#1A1A1A` |
-| `--color-acento` | `#815922` |
-| `--color-secundario` | `#6C6D6F` |
-| `--color-acento-suave` | `rgba(129, 89, 34, 0.10)` |
 
 ```css
 /* app/globals.css */
@@ -90,9 +102,21 @@ Copiar tal cual en `app/globals.css`. La IA usa SIEMPRE estas variables, nunca c
   --color-acento: #815922;
   --color-secundario: #6C6D6F;
   --color-acento-suave: rgba(129, 89, 34, 0.10);
+  --color-overlay: rgba(26, 26, 26, 0.88);
+  --color-overlay-texto: #FFFFFF;
   --fuente-titulos: "Cinzel", serif;
   --fuente-texto: "Lato", sans-serif;
   --radio-borde: 4px;
+}
+
+:root[data-tema="oscuro"] {
+  --color-fondo: #1A1A1A;
+  --color-principal: #FFFFFF;
+  --color-acento: #815922;
+  --color-secundario: #6C6D6F;
+  --color-acento-suave: rgba(129, 89, 34, 0.20);
+  --color-overlay: rgba(26, 26, 26, 0.94);
+  --color-overlay-texto: #FFFFFF;
 }
 
 h1 {

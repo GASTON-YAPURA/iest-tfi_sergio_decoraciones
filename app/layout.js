@@ -1,9 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
+import { cookies } from "next/headers";
 import { Cinzel, Lato } from "next/font/google";
 import BotonLlamar from "../components/BotonLlamar";
 import BotonWhatsApp from "../components/BotonWhatsApp";
 import MenuPrincipal from "../components/MenuPrincipal";
+import SelectorTema from "../components/SelectorTema";
 import { IMAGEN_COMPARTIDA, obtenerUrlSitio, TITULO_SITIO, DESCRIPCION_SITIO } from "../lib/sitio";
 import "./globals.css";
 
@@ -49,9 +51,12 @@ export const metadata = {
   },
 };
 
-export default function LayoutRaiz({ children: contenido }) {
+export default async function LayoutRaiz({ children: contenido }) {
+  const almacenCookies = await cookies();
+  const tema = almacenCookies.get("tema")?.value === "oscuro" ? "oscuro" : "claro";
+
   return (
-    <html lang="es" className={`${cinzel.variable} ${lato.variable}`}>
+    <html lang="es" data-tema={tema} className={`${cinzel.variable} ${lato.variable}`}>
       <body>
         <a className="saltar-contenido" href="#contenido">
           Saltar al contenido
@@ -69,20 +74,39 @@ export default function LayoutRaiz({ children: contenido }) {
                 alt="Logo de Sergio Decoraciones"
                 width={314}
                 height={100}
-                className="logo-escritorio"
+                className="logo-escritorio logo-tema-claro"
                 preload
+              />
+              <Image
+                src="/img/marca/logo-horizontal-blanco.png"
+                alt=""
+                aria-hidden="true"
+                width={314}
+                height={100}
+                className="logo-escritorio logo-tema-oscuro"
               />
               <Image
                 src="/img/marca/logo-sd-dorado.png"
                 alt="Monograma SD de Sergio Decoraciones"
                 width={87}
                 height={102}
-                className="logo-movil"
+                className="logo-movil logo-tema-claro"
                 preload
+              />
+              <Image
+                src="/img/marca/logo-sd-blanco.png"
+                alt=""
+                aria-hidden="true"
+                width={87}
+                height={102}
+                className="logo-movil logo-tema-oscuro"
               />
             </Link>
 
-            <MenuPrincipal />
+            <div className="encabezado-acciones">
+              <MenuPrincipal />
+              <SelectorTema />
+            </div>
           </div>
         </header>
 

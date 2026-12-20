@@ -181,3 +181,16 @@ La IA trabaja una tarea por vez, en orden, y la marca con `[x]` al terminarla. A
 - [x] Agregar pruebas para permisos, referencias, persistencia, página pública y panel
 - [x] Ejecutar `npm test`, `npm run build` y `git diff --check`
 - [x] Actualizar `memory.md` y `11 - RECORRIDO DEL PROYECTO.md`
+
+## Etapa 14: Modo claro/oscuro
+
+> El sitio arranca siempre en tema claro. El usuario puede cambiar a modo oscuro desde el encabezado y la preferencia se recuerda. Se usan solo variables de la marca.
+
+- [x] Definir en `docs/00 - IDENTIDAD-MARCA.md` y `docs/06 - DISE?O-UI.md` el mapeo de temas claro/oscuro
+- [x] Agregar variables de tema oscuro en `app/globals.css` (sin colores escritos a mano)
+- [x] Crear `components/SelectorTema.js` con bot?n accesible y persistencia en localStorage + cookie
+- [x] Leer la cookie de tema en `app/layout.js` y aplicar `data-tema` en `<html>`
+- [x] Mostrar el selector de tema en el encabezado (visible en m?vil y escritorio)
+- [x] Cambiar logos del encabezado seg?n el tema (versiones blancas en oscuro)
+- [x] Ajustar estilos puntuales para contraste en oscuro (tarjetas, formularios, tabla, modal, pie)
+- [x] Probar en m?vil/escritorio y ejecutar `npm test` y `npm run build`
