@@ -1,3 +1,8 @@
+//---
+name: Verificar criterios
+description: Audita el codigo de Sergio Decoraciones contra la Constitucion, la marca, la seguridad y la arquitectura.
+//---
+
 # Skill: verificar-criterios
 
 Esta skill permite auditar automáticamente que el código del proyecto cumpla de forma estricta con los principios establecidos en `docs/CONSTITUCION.md`.

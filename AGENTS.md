@@ -25,6 +25,13 @@ Stack: Next.js (React) + PostgreSQL (Neon) + GitHub + Vercel.
 | `docs/10-SEGURIDAD.md` | Datos sensibles, variables de entorno, validaciones y panel privado |
 | `docs/11 - RECORRIDO DEL PROYECTO.md` | Qué se hizo en cada etapa, por qué y cómo se comprobó (para leer y entender el proyecto) |
 
+## Skills de OpenCode
+
+- Al iniciar cualquier tarea, carga la skill `sergio-decoraciones`.
+- Para cambios visuales o de componentes, carga también `generar-componente-marca`.
+- Antes de finalizar, carga `verificar-criterios` para revisar constitución, seguridad, marca y arquitectura.
+- Usa el tool `skill` con el ID exacto: `sergio-decoraciones`, `generar-componente-marca` o `verificar-criterios`.
+
 ## Reglas obligatorias
 
 - **Leer la Constitución:** Antes de iniciar cualquier tarea, spec o plan, lee íntegramente `docs/CONSTITUCION.md`.

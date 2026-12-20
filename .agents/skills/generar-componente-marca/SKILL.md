@@ -1,3 +1,8 @@
+//---
+name: Generar componente marca
+description: Crea componentes visuales de Next.js con la identidad, responsive y accesibilidad de Sergio Decoraciones
+//---
+
 # Skill: generar-componente-marca
 
 Esta skill guía al agente en la creación de componentes visuales en React (Next.js) adaptados específicamente a la identidad visual de **Sergio Decoraciones**.

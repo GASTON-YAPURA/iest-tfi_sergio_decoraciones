@@ -100,6 +100,41 @@ test("el scroll revela los bloques principales una sola vez", () => {
   assert.match(css, /\.animacion-scroll-visible\s*\{[^}]*opacity: 1/);
 });
 
+test("OpenCode integra las skills del proyecto", () => {
+  const agentes = leerArchivo("AGENTS.md");
+  const configuracion = JSON.parse(leerArchivo("opencode.json"));
+  const skillPrincipal = leerArchivo(
+    ".opencode/skills/sergio-decoraciones/SKILL.md"
+  );
+  const skillMarca = leerArchivo(
+    ".agents/skills/generar-componente-marca/SKILL.md"
+  );
+  const skillVerificacion = leerArchivo(
+    ".agents/skills/verificar-criterios/SKILL.md"
+  );
+
+  assert.match(agentes, /carga la skill `sergio-decoraciones`/);
+  assert.match(agentes, /carga también `generar-componente-marca`/);
+  assert.match(agentes, /carga `verificar-criterios`/);
+  assert.match(skillPrincipal, /^---\r?\nname: Sergio Decoraciones\r?\ndescription:/);
+  assert.match(skillMarca, /^---\r?\nname: Generar componente marca\r?\ndescription:/);
+  assert.match(skillVerificacion, /^---\r?\nname: Verificar criterios\r?\ndescription:/);
+  assert.deepEqual(configuracion.skills, ["./.opencode/skills"]);
+  assert.deepEqual(
+    configuracion.permissions.map((permiso) => permiso.resource),
+    [
+      "sergio-decoraciones",
+      "generar-componente-marca",
+      "verificar-criterios",
+    ]
+  );
+  assert.ok(
+    configuracion.permissions.every(
+      (permiso) => permiso.action === "skill" && permiso.effect === "allow"
+    )
+  );
+});
+
 test("la portada usa el titulo de la marca", () => {
   const inicio = leerArchivo("app/page.js");
   assert.match(inicio, /Decoraciones que transforman tus espacios/);
