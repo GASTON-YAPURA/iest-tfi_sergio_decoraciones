@@ -52,7 +52,11 @@ test("los logos del encabezado cambian segun el tema", () => {
 
   assert.match(layout, /logo-horizontal-blanco\.png/);
   assert.match(layout, /logo-sd-blanco\.png/);
-  assert.match(css, /:root\[data-tema="oscuro"\] \.logo-tema-claro/);
+  assert.match(css, /\.logo-encabezado img\s*\{\s*display: none;/);
+  assert.match(css, /:root\[data-tema="claro"\] \.logo-tema-claro\.logo-movil/);
+  assert.match(css, /:root\[data-tema="oscuro"\] \.logo-tema-oscuro\.logo-movil/);
+  assert.match(css, /:root\[data-tema="claro"\] \.logo-tema-claro\.logo-escritorio/);
+  assert.match(css, /:root\[data-tema="oscuro"\] \.logo-tema-oscuro\.logo-escritorio/);
 });
 
 test("la portada usa el titulo de la marca", () => {

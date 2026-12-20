@@ -140,32 +140,25 @@ img {
   flex-shrink: 0;
 }
 
+/* Cada tema usa un solo logo. El de escritorio o el de movil se elige mas abajo. */
 .logo-escritorio {
-  display: none;
   height: auto;
   width: 168px;
 }
 
 .logo-movil {
-  display: block;
   height: 52px;
   width: auto;
 }
 
-.logo-tema-oscuro {
+/* Todo logo empieza oculto; solo la combinacion tema/tamano correspondiente se muestra. */
+.logo-encabezado img {
   display: none;
 }
 
-:root[data-tema="oscuro"] .logo-tema-claro {
-  display: none !important;
-}
-
+:root[data-tema="claro"] .logo-tema-claro.logo-movil,
 :root[data-tema="oscuro"] .logo-tema-oscuro.logo-movil {
   display: block;
-}
-
-:root[data-tema="oscuro"] .logo-tema-oscuro.logo-escritorio {
-  display: none;
 }
 
 .encabezado-acciones {
@@ -459,18 +452,12 @@ img {
 }
 
 @media (min-width: 900px) {
-  .logo-escritorio {
-    display: block;
-  }
-
-  .logo-movil {
-    display: none;
-  }
-
+  :root[data-tema="claro"] .logo-tema-claro.logo-escritorio,
   :root[data-tema="oscuro"] .logo-tema-oscuro.logo-escritorio {
     display: block;
   }
 
+  :root[data-tema="claro"] .logo-tema-claro.logo-movil,
   :root[data-tema="oscuro"] .logo-tema-oscuro.logo-movil {
     display: none;
   }
