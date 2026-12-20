@@ -378,10 +378,6 @@ img {
   display: block;
 }
 
-.pie-contenido .logo-pie-tema-oscuro {
-  width: 100px;
-}
-
 .pie-contacto {
   display: flex;
   flex-direction: column;
@@ -516,13 +512,24 @@ img {
   }
 
   .pie-contenido {
-    flex-direction: row;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     text-align: left;
+  }
+
+  .pie-contenido > .logo-pie {
+    justify-self: start;
   }
 
   .pie-contacto {
     align-items: flex-end;
+    justify-self: end;
+  }
+
+  .pie-derechos {
+    grid-column: 1 / -1;
+    justify-self: center;
+    text-align: center;
   }
 }
 
