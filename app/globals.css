@@ -343,7 +343,7 @@ img {
 }
 
 .pie {
-  background: linear-gradient(135deg, var(--color-principal), var(--color-acento));
+  background: var(--color-principal);
   color: var(--color-fondo);
   flex-shrink: 0;
   margin-top: 4rem;

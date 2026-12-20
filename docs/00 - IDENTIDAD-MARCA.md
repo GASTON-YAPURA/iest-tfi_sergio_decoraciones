@@ -89,7 +89,7 @@ Notas:
 - En modo oscuro, los textos y títulos pasan a blanco (`--color-principal`) y el fondo a Negro Carbón.
 - Los botones principales mantienen fondo ocre y texto blanco.
 - El logo del encabezado usa la versión blanca sobre fondos oscuros (ya definida en la tabla de logos).
-- El pie usa un degradado de Negro Carbón a Ocre Profundo armado con `--color-principal` (o `--color-fondo` en modo oscuro) y `--color-acento`. No se agregan colores nuevos.
+- En modo claro, el pie usa el Negro Carbón con `--color-principal`. En modo oscuro, usa un degradado de Negro Carbón a Ocre Profundo armado con `--color-fondo` y `--color-acento`. No se agregan colores nuevos.
 
 ## Variables para el código
 

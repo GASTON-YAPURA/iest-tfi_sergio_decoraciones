@@ -65,7 +65,7 @@ test("el pie muestra el credito de autor y el degradado de la marca", () => {
 
   assert.match(layout, /© 2026 - Yapura Gaston - Tec\. Sup en Desarrollo de Software - 3er Año/);
   assert.match(layout, /className="pie-derechos"/);
-  assert.match(css, /\.pie\s*\{[^}]*linear-gradient\(135deg, var\(--color-principal\), var\(--color-acento\)\)/);
+  assert.match(css, /\.pie\s*\{[^}]*background: var\(--color-principal\)/);
   assert.match(css, /:root\[data-tema="oscuro"\] \.pie\s*\{[^}]*linear-gradient\(135deg, var\(--color-fondo\), var\(--color-acento\)\)/);
   assert.match(css, /\.pie-derechos\s*\{[^}]*color: var\(--color-fondo\)/);
   assert.match(css, /:root\[data-tema="oscuro"\] \.pie-derechos\s*\{[^}]*color: var\(--color-principal\)/);
