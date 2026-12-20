@@ -93,6 +93,8 @@ test("el scroll revela los bloques principales una sola vez", () => {
   assert.match(layout, /<AnimacionScroll \/>/);
   assert.match(componente, /IntersectionObserver/);
   assert.match(componente, /MutationObserver/);
+  assert.match(componente, /addedNodes/);
+  assert.match(componente, /prepararNodo/);
   assert.match(componente, /observadorEntrada\.unobserve/);
   assert.match(css, /\.animacion-scroll-pendiente\s*\{[^}]*opacity: 0/);
   assert.match(css, /\.animacion-scroll-visible\s*\{[^}]*opacity: 1/);

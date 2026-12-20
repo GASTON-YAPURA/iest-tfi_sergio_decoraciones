@@ -62,9 +62,27 @@ export default function AnimacionScroll() {
       contenedor.querySelectorAll(SELECTOR_ANIMACION).forEach(prepararElemento);
     }
 
+    function prepararNodo(nodo) {
+      if (nodo.nodeType !== 1) {
+        return;
+      }
+
+      if (nodo.matches(SELECTOR_ANIMACION)) {
+        prepararElemento(nodo);
+      }
+
+      nodo.querySelectorAll(SELECTOR_ANIMACION).forEach(prepararElemento);
+    }
+
+    function prepararCambios(mutaciones) {
+      mutaciones.forEach((mutacion) => {
+        mutacion.addedNodes.forEach(prepararNodo);
+      });
+    }
+
     prepararElementos();
 
-    const observadorCambios = new MutationObserver(prepararElementos);
+    const observadorCambios = new MutationObserver(prepararCambios);
 
     observadorCambios.observe(contenedor, {
       childList: true,
