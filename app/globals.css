@@ -369,6 +369,19 @@ img {
   width: 200px;
 }
 
+.logo-pie {
+  display: none;
+}
+
+:root[data-tema="claro"] .logo-pie-tema-claro,
+:root[data-tema="oscuro"] .logo-pie-tema-oscuro {
+  display: block;
+}
+
+.pie-contenido .logo-pie-tema-oscuro {
+  width: 100px;
+}
+
 .pie-contacto {
   display: flex;
   flex-direction: column;

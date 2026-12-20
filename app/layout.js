@@ -119,6 +119,14 @@ export default async function LayoutRaiz({ children: contenido }) {
               alt="Logo de Sergio Decoraciones"
               width={315}
               height={100}
+              className="logo-pie logo-pie-tema-claro"
+            />
+            <Image
+              src="/img/marca/logo-sd-dorado-principal.png"
+              alt="Logo de Sergio Decoraciones"
+              width={1143}
+              height={1314}
+              className="logo-pie logo-pie-tema-oscuro"
             />
 
             <div className="pie-contacto">

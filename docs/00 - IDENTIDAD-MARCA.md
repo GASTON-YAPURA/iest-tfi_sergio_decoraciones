@@ -23,6 +23,7 @@ El logo combina un monograma **SD** entrelazado con el nombre escrito en Cinzel:
 | Horizontal gris | `marca/logo-horizontal-gris.png` | Blanco | Marca de agua, usos discretos |
 | Horizontal blanco | `marca/logo-horizontal-blanco.png` | Negro Carbón `#1A1A1A` | Pie de página y secciones oscuras |
 | Monograma dorado | `marca/logo-sd-dorado.png` | Blanco | Favicon, redes sociales |
+| Monograma dorado principal | `marca/logo-sd-dorado-principal.png` | Negro Carbón y Ocre Profundo | Pie de página en modo oscuro |
 | Monograma grafito | `marca/logo-sd-grafito.png` | Blanco | Documentos en blanco y negro |
 | Monograma blanco | `marca/logo-sd-blanco.png` | Negro Carbón `#1A1A1A` | Foto de perfil, secciones oscuras |
 
@@ -89,7 +90,7 @@ Notas:
 - En modo oscuro, los textos y títulos pasan a blanco (`--color-principal`) y el fondo a Negro Carbón.
 - Los botones principales mantienen fondo ocre y texto blanco.
 - El logo del encabezado usa la versión blanca sobre fondos oscuros (ya definida en la tabla de logos).
-- En modo claro, el pie usa el Negro Carbón con `--color-principal`. En modo oscuro, usa un degradado de Negro Carbón a Ocre Profundo armado con `--color-fondo` y `--color-acento`. No se agregan colores nuevos.
+- En modo claro, el pie usa el Negro Carbón con `--color-principal` y el logo horizontal blanco. En modo oscuro, usa un degradado de Negro Carbón a Ocre Profundo armado con `--color-fondo` y `--color-acento`, y muestra el monograma dorado principal transparente. No se agregan colores nuevos.
 
 ## Variables para el código
 
