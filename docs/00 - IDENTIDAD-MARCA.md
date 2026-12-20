@@ -22,10 +22,10 @@ El logo combina un monograma **SD** entrelazado con el nombre escrito en Cinzel:
 | Horizontal negro | `marca/logo-horizontal-negro.png` | Blanco | Documentos en blanco y negro |
 | Horizontal gris | `marca/logo-horizontal-gris.png` | Blanco | Marca de agua, usos discretos |
 | Horizontal blanco | `marca/logo-horizontal-blanco.png` | Negro Carbón `#1A1A1A` | Pie de página y secciones oscuras |
-| Monograma dorado | `marca/logo-sd-dorado.png` | Blanco | Favicon, redes sociales |
+| Monograma dorado | `marca/logo-sd-dorado.png` | Blanco | Portada en modo claro, favicon y redes sociales |
 | Monograma dorado principal | `marca/logo-sd-dorado-principal.png` | Negro Carbón y Ocre Profundo | Monograma transparente |
 | Monograma grafito | `marca/logo-sd-grafito.png` | Blanco | Documentos en blanco y negro |
-| Monograma blanco | `marca/logo-sd-blanco.png` | Negro Carbón `#1A1A1A` | Foto de perfil, secciones oscuras |
+| Monograma blanco | `marca/logo-sd-blanco.png` | Negro Carbón `#1A1A1A` | Portada en modo oscuro, foto de perfil y secciones oscuras |
 
 ### Reglas del logo
 

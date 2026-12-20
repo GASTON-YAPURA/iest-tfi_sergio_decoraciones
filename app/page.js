@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import TarjetaTrabajo from "../components/TarjetaTrabajo";
 import { SERVICIOS } from "../lib/servicios";
@@ -47,8 +48,20 @@ export default async function PaginaInicio() {
           </div>
 
           <div className="portada-decoracion" aria-hidden="true">
-            <span className="portada-circulo portada-circulo-grande" />
-            <span className="portada-circulo portada-circulo-chico" />
+            <Image
+              src="/img/marca/logo-sd-dorado.png"
+              alt=""
+              width={1385}
+              height={1625}
+              className="portada-logo portada-logo-claro"
+            />
+            <Image
+              src="/img/marca/logo-sd-blanco.png"
+              alt=""
+              width={2000}
+              height={2000}
+              className="portada-logo portada-logo-oscuro"
+            />
           </div>
         </div>
       </section>

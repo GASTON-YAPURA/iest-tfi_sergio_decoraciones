@@ -91,6 +91,17 @@ test("la portada usa el titulo de la marca", () => {
   assert.match(inicio, /Decoraciones que transforman tus espacios/);
 });
 
+test("la portada cambia el monograma segun el tema", () => {
+  const inicio = leerArchivo("app/page.js");
+  const css = leerArchivo("app/globals.css");
+
+  assert.match(inicio, /logo-sd-dorado\.png/);
+  assert.match(inicio, /logo-sd-blanco\.png/);
+  assert.match(css, /:root\[data-tema="claro"\] \.portada-logo-claro/);
+  assert.match(css, /:root\[data-tema="oscuro"\] \.portada-logo-oscuro/);
+  assert.match(css, /\.portada-logo\s*\{[^}]*height: 300px[^}]*width: 300px/);
+});
+
 test("la portada tiene el boton Ver trabajos", () => {
   const inicio = leerArchivo("app/page.js");
 

@@ -849,25 +849,19 @@ img {
     position: relative;
   }
 
-  .portada-circulo {
-    background: var(--color-acento-suave);
-    border-radius: 50%;
-    display: block;
-    position: absolute;
-  }
-
-  .portada-circulo-grande {
+  .portada-logo {
+    display: none;
     height: 300px;
+    object-fit: contain;
+    position: absolute;
     right: 0;
-    top: 0;
+    top: 10px;
     width: 300px;
   }
 
-  .portada-circulo-chico {
-    bottom: 0;
-    height: 190px;
-    right: 190px;
-    width: 190px;
+  :root[data-tema="claro"] .portada-logo-claro,
+  :root[data-tema="oscuro"] .portada-logo-oscuro {
+    display: block;
   }
 
   .portada-interior {
