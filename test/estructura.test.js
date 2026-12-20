@@ -100,6 +100,10 @@ test("la portada cambia el monograma segun el tema", () => {
   assert.match(css, /:root\[data-tema="claro"\] \.portada-logo-claro/);
   assert.match(css, /:root\[data-tema="oscuro"\] \.portada-logo-oscuro/);
   assert.match(css, /\.portada-logo\s*\{[^}]*height: 300px[^}]*width: 300px/);
+  assert.match(css, /:root\[data-tema="claro"\] \.portada-logo-claro\s*\{[^}]*mix-blend-mode: multiply/);
+  assert.match(css, /:root\[data-tema="oscuro"\] \.portada-logo-oscuro\s*\{[^}]*mix-blend-mode: screen/);
+  assert.match(css, /@keyframes aparecer-logo/);
+  assert.match(css, /@keyframes flotar-logo/);
 });
 
 test("la portada tiene el boton Ver trabajos", () => {

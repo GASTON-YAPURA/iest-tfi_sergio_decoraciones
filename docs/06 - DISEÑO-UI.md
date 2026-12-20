@@ -30,7 +30,7 @@ El diseño sigue el mockup de la página de inicio: encabezado blanco con el log
 - **Título (H1):** "Decoraciones que transforman tus espacios"
 - **Subtítulo:** "Pintura, durlock, empapelado y más, con detalle y buen oficio."
 - **Botón:** "Ver trabajos"
-- **Fondo:** degradé suave de blanco a `--color-acento-suave`, con el monograma dorado a la derecha en modo claro y el monograma blanco en modo oscuro. Ambos ocupan el mismo espacio.
+- **Fondo:** degradé suave de blanco a `--color-acento-suave`, con el monograma dorado a la derecha en modo claro y el monograma blanco en modo oscuro. Ambos tienen el mismo tamaño, sus fondos se transparentan visualmente con `mix-blend-mode` y aparecen con una animación suave.
 
 ## Cómo se aplica la identidad
 

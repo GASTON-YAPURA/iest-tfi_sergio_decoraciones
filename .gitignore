@@ -28,3 +28,6 @@ Thumbs.db
 /ver-sitio-local.bat
 /cambiar-clave.bat
 /scripts/ver-local.mjs
+
+# Documentacion local de skills (no se publica)
+/docs/12 - SKILLS.md

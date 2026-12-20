@@ -65,6 +65,29 @@ main > * {
   }
 }
 
+@keyframes aparecer-logo {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes flotar-logo {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -7px;
+  }
+}
+
 @keyframes aparecer-menu {
   from {
     opacity: 0;
@@ -585,6 +608,10 @@ img {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
   }
+
+  .portada-logo {
+    animation: none !important;
+  }
 }
 
 /* Inicio y servicios. */
@@ -850,6 +877,9 @@ img {
   }
 
   .portada-logo {
+    animation:
+      aparecer-logo 0.65s ease-out both,
+      flotar-logo 4s ease-in-out 0.65s infinite;
     display: none;
     height: 300px;
     object-fit: contain;
@@ -857,6 +887,14 @@ img {
     right: 0;
     top: 10px;
     width: 300px;
+  }
+
+  :root[data-tema="claro"] .portada-logo-claro {
+    mix-blend-mode: multiply;
+  }
+
+  :root[data-tema="oscuro"] .portada-logo-oscuro {
+    mix-blend-mode: screen;
   }
 
   :root[data-tema="claro"] .portada-logo-claro,
