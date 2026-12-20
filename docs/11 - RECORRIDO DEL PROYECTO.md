@@ -54,11 +54,17 @@ Este documento cuenta **cómo se construyó** el sitio de Sergio Decoraciones: q
 
 ## 1-B. Modo claro/oscuro (Etapa 14)
 
-El sitio arranca siempre en **modo claro**. Desde el encabezado se puede cambiar a **modo oscuro** con un bot?n que est? visible tambi?n en el celular. La preferencia se guarda en `localStorage` y en una cookie para que la pr?xima visita arranque con el tema elegido.
+El sitio arranca siempre en **modo claro**. Desde el encabezado se puede cambiar a **modo oscuro** con un botón que está visible también en el celular. La preferencia se guarda en `localStorage` y en una cookie para que la próxima visita arranque con el tema elegido.
 
-El cambio no agrega librer?as ni colores nuevos: invierte los valores de las variables de marca (fondo carb?n y textos blancos en oscuro) y usa las versiones blancas del logo sobre fondos oscuros. El servidor lee la cookie y aplica `data-tema` en `<html>` para evitar un destello inicial. Se ajustaron adem?s los fondos de modales y del visor de fotos para que el contraste se mantenga.
+El cambio no agrega librerías ni colores nuevos: invierte los valores de las variables de marca (fondo carbón y textos blancos en oscuro) y usa las versiones blancas del logo sobre fondos oscuros. El servidor lee la cookie y aplica `data-tema` en `<html>` para evitar un destello inicial. Se ajustaron además los fondos de modales y del visor de fotos para que el contraste se mantenga.
 
-Se comprob? con `npm test` (113 pruebas) y `npm run build`, ambos correctos.
+Se comprobó con `npm test` (113 pruebas) y `npm run build`, ambos correctos.
+
+## 1-C. Crédito y degradado del pie (Etapa 15)
+
+El pie pasó de tener un fondo plano a un degradado de **Negro Carbón a Ocre Profundo**. Se arma con `linear-gradient` usando `var(--color-principal)` (o `var(--color-fondo)` en modo oscuro) y `var(--color-acento)`, así que no entra ningún color nuevo. El logo y los textos siguen en blanco y se leen bien sobre los dos extremos.
+
+Debajo de los datos de contacto se agregó el crédito: **© 2026 - Yapura Gaston - Tec. Sup en Desarrollo de Software - 3er Año**. Es texto del pie común, así que aparece en todas las páginas, incluso en `/admin`, y respeta el tema elegido.
 
 ---
 
@@ -209,7 +215,7 @@ Las diez etapas están en `08 - TAREAS.md`. Cada una tiene sus tareas con casill
        enlace "Saltar al contenido"     ← accesibilidad con teclado
        <header> logo + menú
        <main id="contenido"> …página…
-       <footer> logo blanco + ubicación + WhatsApp + teléfono
+       <footer> degradado carbón → ocre + logo blanco + ubicación + WhatsApp + teléfono + crédito del autor
        botón flotante de WhatsApp
    ```
 

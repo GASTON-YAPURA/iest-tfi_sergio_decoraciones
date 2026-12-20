@@ -126,6 +126,10 @@ export default async function LayoutRaiz({ children: contenido }) {
               <BotonWhatsApp clase="enlace-pie">WhatsApp</BotonWhatsApp>
               <BotonLlamar clase="enlace-pie" mostrarNumero />
             </div>
+
+            <p className="pie-derechos">
+              © 2026 - Yapura Gaston - Tec. Sup en Desarrollo de Software - 3er Año
+            </p>
           </div>
         </footer>
 

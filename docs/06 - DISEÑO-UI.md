@@ -21,7 +21,7 @@ El diseño sigue el mockup de la página de inicio: encabezado blanco con el log
 - **Encabezado:** fondo blanco. A la izquierda va el logo: versión horizontal en computadora y monograma SD en celular. En el centro y a la derecha, el menú: INICIO, SERVICIOS, TRABAJOS, NOSOTROS y el botón CONTACTO. Con la sesión de Sergio iniciada, aparece también el enlace PANEL ADMIN junto a CONTACTO; al salir, deja de aparecer.
 - **Selector de tema:** botón en el encabezado para cambiar entre modo claro y oscuro. En celular se ve en la barra superior (junto al botón de menú), sin necesidad de abrir el menú. En escritorio se ve en el encabezado junto a la navegación. Tiene nombre accesible y estado (`aria-pressed`).
 - **Menú:** letras mayúsculas con espacio entre letras, en Negro Carbón. La página activa va en Ocre Profundo con un subrayado del mismo color. En celular se convierte en menú de tres rayas.
-- **Pie de página:** fondo Negro Carbón, logo horizontal blanco y los datos de contacto en blanco.
+- **Pie de página:** fondo en degradado de Negro Carbón a Ocre Profundo, logo horizontal blanco, datos de contacto en blanco y una línea de derechos de autor: «© 2026 - Yapura Gaston - Tec. Sup en Desarrollo de Software - 3er Año». El degradado se arma con `linear-gradient` usando `var(--color-principal)` (o `var(--color-fondo)` en modo oscuro) y `var(--color-acento)`, sin colores nuevos.
 - **Botón flotante de WhatsApp:** circular, abajo a la derecha, fijo mientras se navega. Fondo Ocre Profundo e ícono blanco.
 
 ## Portada de inicio
@@ -56,7 +56,7 @@ El diseño sigue el mockup de la página de inicio: encabezado blanco con el log
 - El modo oscuro usa las mismas variables de marca, con el mapeo definido en `docs/00 - IDENTIDAD-MARCA.md` (fondo carbón, texto blanco, acento ocre igual).
 - Las secciones oscuras del sitio (como la llamada a contacto) y los modales respetan el tema elegido y no cambian de color de golpe al alternar.
 - En modo oscuro, el encabezado usa fondo carbón y textos claros; el logo cambia a la versión blanca.
-- El pie mantiene contraste y se separa visualmente del contenido.
+- El pie mantiene el degradado de Negro Carbón a Ocre Profundo también en modo oscuro (arranca en `--color-fondo`) y el texto blanco sigue siendo legible sobre ambos extremos.
 - Tarjetas, formularios, tabla y modales adaptan fondo, texto y bordes mediante variables (sin colores nuevos).
 
 ## Panel privado de Sergio

@@ -59,6 +59,18 @@ test("los logos del encabezado cambian segun el tema", () => {
   assert.match(css, /:root\[data-tema="oscuro"\] \.logo-tema-oscuro\.logo-escritorio/);
 });
 
+test("el pie muestra el credito de autor y el degradado de la marca", () => {
+  const layout = leerArchivo("app/layout.js");
+  const css = leerArchivo("app/globals.css");
+
+  assert.match(layout, /© 2026 - Yapura Gaston - Tec\. Sup en Desarrollo de Software - 3er Año/);
+  assert.match(layout, /className="pie-derechos"/);
+  assert.match(css, /\.pie\s*\{[^}]*linear-gradient\(135deg, var\(--color-principal\), var\(--color-acento\)\)/);
+  assert.match(css, /:root\[data-tema="oscuro"\] \.pie\s*\{[^}]*linear-gradient\(135deg, var\(--color-fondo\), var\(--color-acento\)\)/);
+  assert.match(css, /\.pie-derechos\s*\{[^}]*color: var\(--color-fondo\)/);
+  assert.match(css, /:root\[data-tema="oscuro"\] \.pie-derechos\s*\{[^}]*color: var\(--color-principal\)/);
+});
+
 test("la portada usa el titulo de la marca", () => {
   const inicio = leerArchivo("app/page.js");
   assert.match(inicio, /Decoraciones que transforman tus espacios/);

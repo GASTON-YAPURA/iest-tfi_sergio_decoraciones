@@ -15,17 +15,19 @@ Stack: Next.js (React) + PostgreSQL (Neon) + GitHub + Vercel.
 | Identidad de marca (logo, paleta, tipografías) | Hecha: `IDENTIDAD-MARCA.md` |
 | Especificaciones (`01` a `10` y `AGENTS.md`) | Hechas |
 | `Legends.md`, `Memory.md` y `Commits.md` | Hechos |
-| Código del sitio | Etapas 8 a 14 completas: panel privado `/admin` con secciones separadas para consultas, trabajos y servicios |
+| Código del sitio | Etapas 8 a 15 completas: panel privado `/admin` con secciones separadas, modo claro/oscuro, logos por tema y pie con crédito y degradado |
 | SEO y calidad (Etapa 8) | Hechos: `lib/sitio.js`, `robots.txt`, `sitemap.xml`, metadatos por página, contraste, lista de seguridad y pruebas |
 | Fotos de trabajos en la base (Etapa 9) | Hechas: tabla `trabajo_fotos`, `/api/trabajos/[id]/foto`, importación con `npm run db:fotos`, galería y visor con varias fotos |
 | Panel completo de consultas y trabajos (Etapa 9) | Hecho: consultas (buscar, filtrar, paginar, archivar, restaurar, borrar y exportar PDF) y trabajos (CRUD, varias fotos con texto alternativo y orden, compresión en el navegador, ocultar/mostrar y borrar con confirmación); las mutaciones revalidan inmediatamente el inicio y la galería pública |
 | Ingreso del panel | Hecho: el formulario permite mostrar u ocultar la contraseña con un botón accesible |
 | Regreso al panel desde el sitio | Hecho: «Panel admin» aparece junto a «Contacto» solo con una sesión válida; el menú del sitio permite revisar la página pública sin cerrar sesión |
 | Servicios adicionales para trabajos | Hecho: se crean en la sección Servicios, con nombre, detalle y descripción; aparecen como fichas en `/servicios` y se pueden asignar como categoría a trabajos. Crear un trabajo o un servicio no crea el otro. Se pueden ocultar y volver a mostrar; el borrado se bloquea mientras haya trabajos asociados.  |
-| Modo claro/oscuro | El servidor arranca siempre en claro, aplica `data-tema` desde la cookie y el bot?n del encabezado guarda la preferencia; en oscuro se invierten fondo/texto con la misma paleta | Es todo el sitio, se recuerda entre visitas y no agrega colores ni librer?as |
+| Modo claro/oscuro | El servidor arranca siempre en claro, aplica `data-tema` desde la cookie y el botón del encabezado guarda la preferencia; en oscuro se invierten fondo/texto con la misma paleta | Es todo el sitio, se recuerda entre visitas y no agrega colores ni librerías |
+| Pie con crédito y degradado | El pie muestra «© 2026 - Yapura Gaston - Tec. Sup en Desarrollo de Software - 3er Año» y usa un degradado de Negro Carbón a Ocre Profundo con las variables de marca, también en modo oscuro | No agrega colores nuevos y el crédito aparece en todas las páginas del sitio |
 | Declaración de IA | Hecha: `docs/DECLARACION-IA.md` y `multimedia/FICHAS-IA.md` (fotos con prompts de ChatGPT e imágenes de Gemini) |
 | Publicación en Vercel | Pendiente: variables de entorno, contraseña definitiva y deploy con HTTPS |
-| Modo claro/oscuro | Hecho: bot?n en el encabezado (visible en m?vil), preferencia en localStorage + cookie, logos blancos en modo oscuro y solo colores de marca. 113 pruebas y build correctos |
+| Modo claro/oscuro | Hecho: botón en el encabezado (visible en móvil), preferencia en localStorage + cookie, logos blancos en modo oscuro y solo colores de marca. 113 pruebas y build correctos |
+| Pie con crédito y degradado | Hecho: texto «© 2026 - Yapura Gaston - Tec. Sup en Desarrollo de Software - 3er Año» y degradado carbón → ocre en `app/layout.js` y `app/globals.css` | Se validó con pruebas y build |
 | Informe escrito del TP | Pendiente |
 
 **Próximo paso:** publicar en Vercel con las variables de entorno.

@@ -186,11 +186,22 @@ La IA trabaja una tarea por vez, en orden, y la marca con `[x]` al terminarla. A
 
 > El sitio arranca siempre en tema claro. El usuario puede cambiar a modo oscuro desde el encabezado y la preferencia se recuerda. Se usan solo variables de la marca.
 
-- [x] Definir en `docs/00 - IDENTIDAD-MARCA.md` y `docs/06 - DISE?O-UI.md` el mapeo de temas claro/oscuro
+- [x] Definir en `docs/00 - IDENTIDAD-MARCA.md` y `docs/06 - DISEÑO-UI.md` el mapeo de temas claro/oscuro
 - [x] Agregar variables de tema oscuro en `app/globals.css` (sin colores escritos a mano)
-- [x] Crear `components/SelectorTema.js` con bot?n accesible y persistencia en localStorage + cookie
+- [x] Crear `components/SelectorTema.js` con botón accesible y persistencia en localStorage + cookie
 - [x] Leer la cookie de tema en `app/layout.js` y aplicar `data-tema` en `<html>`
-- [x] Mostrar el selector de tema en el encabezado (visible en m?vil y escritorio)
-- [x] Cambiar logos del encabezado seg?n el tema (versiones blancas en oscuro)
+- [x] Mostrar el selector de tema en el encabezado (visible en móvil y escritorio)
+- [x] Cambiar logos del encabezado según el tema (versiones blancas en oscuro)
 - [x] Ajustar estilos puntuales para contraste en oscuro (tarjetas, formularios, tabla, modal, pie)
-- [x] Probar en m?vil/escritorio y ejecutar `npm test` y `npm run build`
+- [x] Probar en móvil/escritorio y ejecutar `npm test` y `npm run build`
+
+## Etapa 15: Derechos de autor y degradado del pie
+
+> El pie muestra el crédito del autor y usa un degradado de Negro Carbón a Ocre Profundo armado solo con variables de la marca.
+
+- [x] Documentar el crédito y el degradado en `docs/00 - IDENTIDAD-MARCA.md` y `docs/06 - DISEÑO-UI.md`
+- [x] Agregar la línea «© 2026 - Yapura Gaston - Tec. Sup en Desarrollo de Software - 3er Año» en el pie de `app/layout.js`
+- [x] Aplicar el degradado carbón → ocre en `.pie` y ajustar `.pie-derechos` para ambos temas en `app/globals.css`
+- [x] Agregar pruebas del crédito y del degradado en `test/estructura.test.js`
+- [x] Ejecutar `npm test`, `npm run build` y `git diff --check`
+- [x] Actualizar `memory.md` y `11 - RECORRIDO DEL PROYECTO.md`
