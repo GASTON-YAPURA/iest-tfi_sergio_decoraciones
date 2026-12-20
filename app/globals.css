@@ -887,6 +887,7 @@ img {
 
   :root[data-tema="claro"] .portada-logo-claro {
     mix-blend-mode: multiply;
+    scale: 0.82;
   }
 
   :root[data-tema="claro"] .portada-logo-claro,
