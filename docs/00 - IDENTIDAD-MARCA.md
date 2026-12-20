@@ -21,11 +21,13 @@ El logo combina un monograma **SD** entrelazado con el nombre escrito en Cinzel:
 | Horizontal ocre | `marca/logo-horizontal-ocre.png` | Blanco | Impresos, sello en presupuestos |
 | Horizontal negro | `marca/logo-horizontal-negro.png` | Blanco | Documentos en blanco y negro |
 | Horizontal gris | `marca/logo-horizontal-gris.png` | Blanco | Marca de agua, usos discretos |
-| Horizontal blanco | `marca/logo-horizontal-blanco.png` | Negro Carbón `#1A1A1A` | Pie de página y secciones oscuras |
+| Horizontal blanco | `marca/logo-horizontal-blanco.png` | Negro Carbón `#1A1A1A` | Encabezado y secciones oscuras |
+| Horizontal blanco transparente | `marca/logo-horizontal-blanco-transparente.png` | Negro Carbón y Ocre Profundo | Pie de página |
 | Monograma dorado | `marca/logo-sd-dorado.png` | Blanco | Portada en modo claro, favicon y redes sociales |
 | Monograma dorado principal | `marca/logo-sd-dorado-principal.png` | Negro Carbón y Ocre Profundo | Monograma transparente |
 | Monograma grafito | `marca/logo-sd-grafito.png` | Blanco | Documentos en blanco y negro |
-| Monograma blanco | `marca/logo-sd-blanco.png` | Negro Carbón `#1A1A1A` | Portada en modo oscuro, foto de perfil y secciones oscuras |
+| Monograma blanco | `marca/logo-sd-blanco.png` | Negro Carbón `#1A1A1A` | Encabezado móvil, foto de perfil y secciones oscuras |
+| Monograma blanco transparente | `marca/logo-sd-blanco-transparente.png` | Negro Carbón y Ocre Profundo | Portada y encabezado móvil en modo oscuro |
 
 ### Reglas del logo
 
@@ -90,7 +92,7 @@ Notas:
 - En modo oscuro, los textos y títulos pasan a blanco (`--color-principal`) y el fondo a Negro Carbón.
 - Los botones principales mantienen fondo ocre y texto blanco.
 - El logo del encabezado usa la versión blanca sobre fondos oscuros (ya definida en la tabla de logos).
-- En modo claro, el pie usa el Negro Carbón con `--color-principal` y el logo horizontal blanco. En modo oscuro, usa un degradado de Negro Carbón a Ocre Profundo armado con `--color-fondo` y `--color-acento`, y muestra el mismo logo horizontal blanco con el fondo negro transparentado visualmente mediante `mix-blend-mode`. No se agregan colores nuevos.
+- En modo claro, el pie usa el Negro Carbón con `--color-principal` y el logo horizontal blanco. En modo oscuro, usa un degradado de Negro Carbón a Ocre Profundo armado con `--color-fondo` y `--color-acento`, y muestra el logo horizontal blanco transparente. No se agregan colores nuevos.
 
 ## Variables para el código
 

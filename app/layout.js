@@ -94,7 +94,7 @@ export default async function LayoutRaiz({ children: contenido }) {
                 preload
               />
               <Image
-                src="/img/marca/logo-sd-blanco.png"
+                src="/img/marca/logo-sd-blanco-transparente.png"
                 alt=""
                 aria-hidden="true"
                 width={87}
@@ -115,7 +115,7 @@ export default async function LayoutRaiz({ children: contenido }) {
         <footer className="pie">
           <div className="contenedor pie-contenido">
             <Image
-              src="/img/marca/logo-horizontal-blanco.png"
+              src="/img/marca/logo-horizontal-blanco-transparente.png"
               alt="Logo de Sergio Decoraciones"
               width={315}
               height={100}

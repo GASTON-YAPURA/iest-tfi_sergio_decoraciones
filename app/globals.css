@@ -436,10 +436,6 @@ img {
   width: 200px;
 }
 
-:root[data-tema="oscuro"] .logo-pie {
-  mix-blend-mode: screen;
-}
-
 .pie-contacto {
   display: flex;
   flex-direction: column;
@@ -891,10 +887,6 @@ img {
 
   :root[data-tema="claro"] .portada-logo-claro {
     mix-blend-mode: multiply;
-  }
-
-  :root[data-tema="oscuro"] .portada-logo-oscuro {
-    mix-blend-mode: screen;
   }
 
   :root[data-tema="claro"] .portada-logo-claro,

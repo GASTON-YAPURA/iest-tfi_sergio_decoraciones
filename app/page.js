@@ -56,7 +56,7 @@ export default async function PaginaInicio() {
               className="portada-logo portada-logo-claro"
             />
             <Image
-              src="/img/marca/logo-sd-blanco.png"
+              src="/img/marca/logo-sd-blanco-transparente.png"
               alt=""
               width={2000}
               height={2000}

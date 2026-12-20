@@ -51,8 +51,8 @@ Las seis fotos de trabajos se generaron con **Gemini** a partir de prompts escri
 
 | Campo | Detalle |
 |---|---|
-| **Pieza** | Ocho variantes del logo para fondos claros y oscuros |
-| **Archivos** | `logo-horizontal-principal.png`, `logo-horizontal-ocre.png`, `logo-horizontal-negro.png`, `logo-horizontal-gris.png`, `logo-horizontal-blanco.png`, `logo-sd-dorado.png`, `logo-sd-grafito.png`, `logo-sd-blanco.png` |
+| **Pieza** | Diez variantes del logo para fondos claros y oscuros |
+| **Archivos** | `logo-horizontal-principal.png`, `logo-horizontal-ocre.png`, `logo-horizontal-negro.png`, `logo-horizontal-gris.png`, `logo-horizontal-blanco.png`, `logo-horizontal-blanco-transparente.png`, `logo-sd-dorado.png`, `logo-sd-grafito.png`, `logo-sd-blanco.png`, `logo-sd-blanco-transparente.png` |
 | **Tipo** | Logos horizontal y monograma |
 | **Herramienta** | **Canva**, a partir del monograma de la ficha IA-01 |
 | **Fecha** | 06/10/2026 |

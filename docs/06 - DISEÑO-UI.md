@@ -21,7 +21,7 @@ El diseño sigue el mockup de la página de inicio: encabezado blanco con el log
 - **Encabezado:** fondo blanco. A la izquierda va el logo: versión horizontal en computadora y monograma SD en celular. En el centro y a la derecha, el menú: INICIO, SERVICIOS, TRABAJOS, NOSOTROS y el botón CONTACTO. Con la sesión de Sergio iniciada, aparece también el enlace PANEL ADMIN junto a CONTACTO; al salir, deja de aparecer.
 - **Selector de tema:** botón en el encabezado para cambiar entre modo claro y oscuro. En celular se ve en la barra superior (junto al botón de menú), sin necesidad de abrir el menú. En escritorio se ve en el encabezado junto a la navegación. Tiene nombre accesible y estado (`aria-pressed`).
 - **Menú:** letras mayúsculas con espacio entre letras, en Negro Carbón. La página activa va en Ocre Profundo con un subrayado del mismo color. En celular se convierte en menú de tres rayas.
-- **Pie de página:** en modo claro, fondo plano Negro Carbón con logo horizontal blanco; en modo oscuro, fondo en degradado de Negro Carbón a Ocre Profundo con el mismo logo horizontal blanco y el fondo negro transparentado visualmente. El logo tiene el mismo ancho y ubicación en ambos temas. En computadora, el logo y los datos quedan en la fila superior, y la línea de derechos de autor: «© 2026 - Yapura Gaston - Tec. Sup en Desarrollo de Software - 3er Año» queda centrada debajo. En celular, todo se apila. El degradado oscuro se arma con `linear-gradient` usando `var(--color-fondo)` y `var(--color-acento)`, sin colores nuevos.
+- **Pie de página:** en modo claro, fondo plano Negro Carbón con logo horizontal blanco; en modo oscuro, fondo en degradado de Negro Carbón a Ocre Profundo con el logo horizontal blanco transparente. El logo tiene el mismo ancho y ubicación en ambos temas. En computadora, el logo y los datos quedan en la fila superior, y la línea de derechos de autor: «© 2026 - Yapura Gaston - Tec. Sup en Desarrollo de Software - 3er Año» queda centrada debajo. En celular, todo se apila. El degradado oscuro se arma con `linear-gradient` usando `var(--color-fondo)` y `var(--color-acento)`, sin colores nuevos.
 - **Animaciones:** las páginas aparecen con una entrada suave; botones, enlaces, selector de tema y tarjetas tienen respuestas visuales al pasar el cursor; el menú móvil se despliega con una animación breve; el cambio de tema tiene una transición suave. Todo se desactiva automáticamente si el usuario prefiere menos movimiento.
 - **Botón flotante de WhatsApp:** circular, abajo a la derecha, fijo mientras se navega. Fondo Ocre Profundo e ícono blanco.
 
@@ -30,7 +30,7 @@ El diseño sigue el mockup de la página de inicio: encabezado blanco con el log
 - **Título (H1):** "Decoraciones que transforman tus espacios"
 - **Subtítulo:** "Pintura, durlock, empapelado y más, con detalle y buen oficio."
 - **Botón:** "Ver trabajos"
-- **Fondo:** degradé suave de blanco a `--color-acento-suave`, con el monograma dorado a la derecha en modo claro y el monograma blanco en modo oscuro. Ambos tienen el mismo tamaño, sus fondos se transparentan visualmente con `mix-blend-mode` y aparecen con una animación suave.
+- **Fondo:** degradé suave de blanco a `--color-acento-suave`, con el monograma dorado a la derecha en modo claro y el monograma blanco transparente en modo oscuro. Ambos tienen el mismo tamaño y aparecen con una animación suave.
 
 ## Cómo se aplica la identidad
 
