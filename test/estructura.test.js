@@ -85,6 +85,19 @@ test("el sitio incluye animaciones suaves y respeta menos movimiento", () => {
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]*animation-duration: 0\.01ms !important/);
 });
 
+test("el scroll revela los bloques principales una sola vez", () => {
+  const layout = leerArchivo("app/layout.js");
+  const componente = leerArchivo("components/AnimacionScroll.js");
+  const css = leerArchivo("app/globals.css");
+
+  assert.match(layout, /<AnimacionScroll \/>/);
+  assert.match(componente, /IntersectionObserver/);
+  assert.match(componente, /MutationObserver/);
+  assert.match(componente, /observadorEntrada\.unobserve/);
+  assert.match(css, /\.animacion-scroll-pendiente\s*\{[^}]*opacity: 0/);
+  assert.match(css, /\.animacion-scroll-visible\s*\{[^}]*opacity: 1/);
+});
+
 test("la portada usa el titulo de la marca", () => {
   const inicio = leerArchivo("app/page.js");
   assert.match(inicio, /Decoraciones que transforman tus espacios/);

@@ -53,6 +53,18 @@ main > * {
   animation: aparecer-contenido 0.45s ease-out both;
 }
 
+.animacion-scroll-pendiente {
+  opacity: 0;
+  transition: opacity 0.55s ease-out, translate 0.55s ease-out;
+  translate: 0 18px;
+}
+
+.animacion-scroll-visible {
+  opacity: 1;
+  transition: opacity 0.55s ease-out, translate 0.55s ease-out;
+  translate: 0 0;
+}
+
 @keyframes aparecer-contenido {
   from {
     opacity: 0;
@@ -607,6 +619,13 @@ img {
 
   .portada-logo {
     animation: none !important;
+  }
+
+  .animacion-scroll-pendiente,
+  .animacion-scroll-visible {
+    opacity: 1;
+    transition: none;
+    translate: 0 0;
   }
 }
 

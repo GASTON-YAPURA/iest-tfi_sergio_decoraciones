@@ -4,6 +4,7 @@ import { cookies } from "next/headers";
 import { Cinzel, Lato } from "next/font/google";
 import BotonLlamar from "../components/BotonLlamar";
 import BotonWhatsApp from "../components/BotonWhatsApp";
+import AnimacionScroll from "../components/AnimacionScroll";
 import MenuPrincipal from "../components/MenuPrincipal";
 import SelectorTema from "../components/SelectorTema";
 import { IMAGEN_COMPARTIDA, obtenerUrlSitio, TITULO_SITIO, DESCRIPCION_SITIO } from "../lib/sitio";
@@ -111,6 +112,7 @@ export default async function LayoutRaiz({ children: contenido }) {
         </header>
 
         <main id="contenido">{contenido}</main>
+        <AnimacionScroll />
 
         <footer className="pie">
           <div className="contenedor pie-contenido">
